@@ -1,0 +1,17 @@
+package com.AutoSeller.Project.user.valueObject.Address;
+
+public enum Province {
+    ALAVA, ALBACETE, ALICANTE, ALMERIA, ASTURIAS, AVILA, BADAJOZ, BALEARES,
+    BARCELONA, BURGOS, CACERES, CADIZ, CANTABRIA, CASTELLON, CIUDAD_REAL,
+    CORDOBA, CORUÑA, CUENCA, GIRONA, GRANADA, GUADALAJARA, GUIPUZCOA,
+    HUELVA, HUESCA, JAEN, LEON, LLEIDA, LUGO, MADRID, MALAGA, MURCIA,
+    NAVARRA, OURENSE, PALENCIA, LAS_PALMAS, PONTEVEDRA, LA_RIOJA, SALAMANCA,
+    SEGOVIA, SEVILLA, SORIA, TARRAGONA, SANTA_CRUZ_DE_TENERIFE, TERUEL,
+    TOLEDO, VALENCIA, VALLADOLID, VIZCAYA, ZAMORA, ZARAGOZA, CEUTA, MELILLA;
+
+    
+    public String getDisplayName() {
+        String name = this.name().replace("_", " ").toLowerCase();
+        return name.substring(0, 1).toUpperCase() + name.substring(1);
+    }
+}
